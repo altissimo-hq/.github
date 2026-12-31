@@ -49,7 +49,7 @@ Opinionated, production-tested modules published under [`altissimo-hq`](https://
 
 ---
 
-## More Python Packages & Tools
+## More Python Packages
 
 **Published on PyPI:**
 [`altissimo-customerio`](https://github.com/altissimo-hq/customerio-python) ([PyPI](https://pypi.org/project/altissimo-customerio/)) ·
@@ -59,9 +59,6 @@ Opinionated, production-tested modules published under [`altissimo-hq`](https://
 [`altissimo-clinicaltrials`](https://github.com/altissimo-hq/clinicaltrials-python) ([PyPI](https://pypi.org/project/altissimo-clinicaltrials/))
 
 Browse all [`python-packages`](https://github.com/orgs/altissimo-hq/repositories?q=topic%3Apython-packages) repositories for additional SaaS, genomics, and life-sciences API clients.
-
-**Tools:**
-- **[`autoclass`](https://github.com/altissimo-hq/autoclass)** — Interactive Google Cloud Storage Autoclass cost calculator ([autoclass.altissimo.io](https://autoclass.altissimo.io)).
 
 ---
 
